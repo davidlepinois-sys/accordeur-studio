@@ -2,6 +2,9 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+<link rel="manifest" href="/accordeur-studio/manifest.webmanifest">
+<meta name="theme-color" content="#111827">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accordeur Multi-Instruments, Bourdon & Métronome — 2026@ David LEPINOIS</title>
     <style>
@@ -4526,5 +4529,13 @@
             }
         })();
     </script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/accordeur-studio/sw.js').catch(() => {});
+    });
+  }
+</script>
+
 </body>
 </html>
