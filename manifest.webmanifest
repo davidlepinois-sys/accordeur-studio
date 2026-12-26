@@ -1,0 +1,22 @@
+{
+  "name": "Accordeur Studio",
+  "short_name": "Accordeur",
+  "description": "Accordeur multi-instrument",
+  "start_url": "/accordeur-studio/index.html",
+  "scope": "/accordeur-studio/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "/accordeur-studio/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/accordeur-studio/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
